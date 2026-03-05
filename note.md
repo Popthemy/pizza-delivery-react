@@ -28,3 +28,13 @@ vid 21 module , section 2
   - Think about state managment+ data handling
 4. Decide on what libraries to use (tech stack)
 
+## render as you fetch
+
+- Using the loader of react router dom, the fetch happens at the same time the router is been rendered . more faster.
+
+## render on fetch
+
+- rendering after fetch, fetch first then render
+
+
+> from the useNavigation()  we can check if an application is currently loading, idle, submitting
